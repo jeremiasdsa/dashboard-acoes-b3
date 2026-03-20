@@ -11,6 +11,7 @@ TICKERS = {
     "ITUB4": "ITUB4.SA",
     "PETR4": "PETR4.SA",
     "VALE3": "VALE3.SA",
+    "BBAS3": "BBAS3.SA",
 }
 
 
